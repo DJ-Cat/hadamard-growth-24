@@ -21,3 +21,24 @@ Run the sweep (resumable; checkpoints go to `had24/spill_*`, a few hundred MB pe
 
     caffeinate -i had24/sweep.sh
     python3 had24/summarize.py
+
+## Data credits
+
+Two third-party datasets are included. Both are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), not under this repository's MIT license.
+
+- **Hadamard matrices of orders 20 and 24:** Brendan McKay,
+  [Combinatorial Data: Hadamard matrices](https://users.cecs.anu.edu.au/~bdm/data/hadamard.html). The original files are
+  `had24_dl/had20.txt` and `had24_dl/had24.txt`. The files `had20/mckay20_XX.txt` and `had24/h24_XX.txt` are the same
+  matrices converted from hexadecimal to `+`/`-` format, one matrix per file.
+- **Order-20 pivot values:** Fernando Sánchez Lasheras, *Exact GECP pivot values by elimination level for Hadamard
+  matrices of order 20*, Zenodo (2026), [doi:10.5281/zenodo.20959387](https://doi.org/10.5281/zenodo.20959387).
+  Unmodified copies are in `zenodo_dl/`.
+
+The counterexamples checked in `andia_check/` are by Matias Andia
+([paper](https://zenodo.org/records/23871097), [code](https://github.com/matias-ma/hadamard_cp)). None of those files are
+included here.
+
+## License
+
+The code and write-up are released under the [MIT License](LICENSE). The third-party data above keeps its own license.

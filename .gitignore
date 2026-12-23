@@ -6,3 +6,5 @@ __pycache__/
 /andia_check/check4096
 /andia_check/hadamard_cp/
 /had24/spill_*
+# McKay's web page (not covered by his data license)
+/had24_dl/bdm.html
