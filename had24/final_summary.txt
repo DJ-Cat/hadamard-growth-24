@@ -1,0 +1,67 @@
+h24_01: max=24 inner_max=12 states(RC)=1,920,852,755 time=94.0min peak=3.28GB
+h24_02: max=24 inner_max=12 states(RC)=1,051,766,019 time=62.0min peak=2.38GB
+h24_03: max=24 inner_max=12 states(RC)=948,054,595 time=30.2min peak=2.70GB
+h24_04: max=24 inner_max=12 states(RC)=949,064,863 time=20.7min peak=2.47GB
+h24_05: max=24 inner_max=12 states(RC)=889,529,025 time=12.9min peak=2.41GB
+h24_06: max=24 inner_max=12 states(RC)=881,999,014 time=12.9min peak=2.36GB
+h24_07: max=24 inner_max=12 states(RC)=831,982,831 time=12.0min peak=2.31GB
+h24_08: max=24 inner_max=12 states(RC)=834,417,695 time=12.0min peak=2.16GB
+h24_09: max=24 inner_max=12 states(RC)=1,245,195,763 time=18.4min peak=2.55GB
+h24_10: max=24 inner_max=12 states(RC)=948,054,595 time=14.4min peak=2.07GB
+h24_11: max=24 inner_max=12 states(RC)=949,064,863 time=14.2min peak=2.31GB
+h24_12: max=24 inner_max=12 states(RC)=1,160,712,191 time=17.2min peak=3.36GB
+h24_13: max=24 inner_max=12 states(RC)=834,472,535 time=12.3min peak=2.34GB
+h24_14: max=24 inner_max=12 states(RC)=780,791,509 time=11.2min peak=2.29GB
+h24_15: max=24 inner_max=12 states(RC)=844,099,211 time=12.2min peak=2.47GB
+h24_16: max=24 inner_max=12 states(RC)=710,815,071 time=10.0min peak=2.15GB
+h24_17: max=24 inner_max=12 states(RC)=771,700,943 time=10.9min peak=1.90GB
+h24_18: max=24 inner_max=12 states(RC)=810,155,311 time=11.8min peak=1.98GB
+h24_19: max=24 inner_max=12 states(RC)=735,176,551 time=10.1min peak=2.21GB
+h24_20: max=24 inner_max=12 states(RC)=837,167,323 time=12.0min peak=2.69GB
+h24_21: max=24 inner_max=12 states(RC)=771,714,590 time=11.0min peak=2.34GB
+h24_22: max=24 inner_max=12 states(RC)=712,875,869 time=10.1min peak=2.11GB
+h24_23: max=24 inner_max=12 states(RC)=1,245,195,763 time=18.4min peak=2.92GB
+h24_24: max=24 inner_max=12 states(RC)=774,669,608 time=11.1min peak=2.10GB
+h24_25: max=24 inner_max=12 states(RC)=715,749,757 time=10.2min peak=1.86GB
+h24_26: max=24 inner_max=12 states(RC)=774,080,399 time=11.3min peak=1.88GB
+h24_27: max=24 inner_max=12 states(RC)=842,224,615 time=12.5min peak=2.29GB
+h24_28: max=24 inner_max=12 states(RC)=1,160,712,191 time=17.1min peak=2.62GB
+h24_29: max=24 inner_max=12 states(RC)=1,170,112,265 time=18.0min peak=2.33GB
+h24_30: max=24 inner_max=12 states(RC)=889,529,025 time=14.1min peak=2.36GB
+h24_31: max=24 inner_max=12 states(RC)=881,999,014 time=14.9min peak=2.45GB
+h24_32: max=24 inner_max=12 states(RC)=780,791,509 time=16.2min peak=2.04GB
+h24_33: max=24 inner_max=12 states(RC)=771,700,943 time=17.1min peak=2.17GB
+h24_34: max=24 inner_max=12 states(RC)=1,099,254,651 time=26.2min peak=2.78GB
+h24_35: max=24 inner_max=12 states(RC)=771,714,590 time=12.1min peak=2.49GB
+h24_36: max=24 inner_max=12 states(RC)=774,669,608 time=10.8min peak=2.26GB
+h24_37: max=24 inner_max=12 states(RC)=774,080,399 time=10.7min peak=2.32GB
+h24_38: max=24 inner_max=12 states(RC)=710,829,190 time=9.6min peak=2.26GB
+h24_39: max=24 inner_max=12 states(RC)=710,829,190 time=9.9min peak=2.42GB
+h24_40: max=24 inner_max=12 states(RC)=706,333,094 time=9.5min peak=2.35GB
+h24_41: max=24 inner_max=12 states(RC)=710,167,926 time=9.5min peak=2.14GB
+h24_42: max=24 inner_max=12 states(RC)=647,905,379 time=8.7min peak=1.92GB
+h24_43: max=24 inner_max=12 states(RC)=710,502,528 time=10.8min peak=2.00GB
+h24_44: max=24 inner_max=12 states(RC)=1,099,254,651 time=20.5min peak=2.39GB
+h24_45: max=24 inner_max=12 states(RC)=1,384,338,527 time=28.4min peak=3.26GB
+h24_46: max=24 inner_max=12 states(RC)=1,098,135,007 time=24.7min peak=2.40GB
+h24_47: max=24 inner_max=12 states(RC)=831,982,831 time=15.8min peak=2.18GB
+h24_48: max=24 inner_max=12 states(RC)=834,417,695 time=12.9min peak=2.04GB
+h24_49: max=24 inner_max=12 states(RC)=710,815,071 time=10.8min peak=2.34GB
+h24_50: max=24 inner_max=12 states(RC)=735,176,551 time=10.4min peak=2.30GB
+h24_51: max=24 inner_max=12 states(RC)=712,875,869 time=10.5min peak=2.35GB
+h24_52: max=24 inner_max=12 states(RC)=715,749,757 time=10.4min peak=1.98GB
+h24_53: max=24 inner_max=12 states(RC)=647,905,379 time=9.0min peak=1.97GB
+h24_54: max=24 inner_max=12 states(RC)=1,032,495,417 time=15.9min peak=2.67GB
+h24_55: max=24 inner_max=12 states(RC)=590,764,639 time=8.6min peak=2.16GB
+h24_56: max=24 inner_max=12 states(RC)=1,098,135,007 time=17.6min peak=2.89GB
+h24_57: max=24 inner_max=12 states(RC)=473,268,472 time=6.5min peak=2.12GB
+h24_58: max=24 inner_max=12 states(RC)=1,170,112,265 time=18.1min peak=3.39GB
+h24_59: max=24 inner_max=12 states(RC)=1,032,495,417 time=15.5min peak=2.88GB
+h24_60: max=24 inner_max=12 states(RC)=1,384,338,527 time=21.6min peak=2.41GB
+
+complete classes: 60/60
+global max pivot over completed classes: 24  (n = 24)
+distinct pivot values per level (union): [1, 1, 1, 1, 2, 2, 3, 11, 69, 455, 3497, 19289, 18244, 2719, 311, 50, 13, 4, 4, 2, 2, 1, 1, 1]
+max per level (union): ['1', '2', '2', '4', '3', '4', '4', '8', '7', '8', '8', '12', '9', '48/5', '21/2', '12', '9', '12', '12', '12', '12', '12', '12', '24']
+distinct fingerprints: 36 (classes sharing a fingerprint: [['h24_03', 'h24_10'], ['h24_04', 'h24_11'], ['h24_05', 'h24_30'], ['h24_06', 'h24_31'], ['h24_07', 'h24_47'], ['h24_08', 'h24_48'], ['h24_09', 'h24_23'], ['h24_12', 'h24_28'], ['h24_14', 'h24_32'], ['h24_16', 'h24_49'], ['h24_17', 'h24_33'], ['h24_19', 'h24_50'], ['h24_21', 'h24_35'], ['h24_22', 'h24_51'], ['h24_24', 'h24_36'], ['h24_25', 'h24_52'], ['h24_26', 'h24_37'], ['h24_29', 'h24_58'], ['h24_34', 'h24_44'], ['h24_38', 'h24_39'], ['h24_42', 'h24_53'], ['h24_45', 'h24_60'], ['h24_46', 'h24_56'], ['h24_54', 'h24_59']])
+earlier Paley q=23 run matches: ['h24_57']

@@ -1,0 +1,23 @@
+n=20 M0=5 (levels with remaining order m<=5 use canonical block keys)
+level  1 (pivot p_1, m=20, RC): states=1 edges=400 nvalues=1 max=1/1 | next=400 passes=1 cur_list=0.0MB set=0.8MB rss=0.00GB peak=0.00GB t=0.0s values: 1
+level  2 (pivot p_2, m=19, RC): states=400 edges=76000 nvalues=1 max=2/1 | next=19000 passes=1 cur_list=0.0MB set=1.0MB rss=0.00GB peak=0.00GB t=0.0s values: 2
+level  3 (pivot p_3, m=18, RC): states=19000 edges=3420000 nvalues=1 max=2/1 | next=570000 passes=1 cur_list=0.0MB set=4.0MB rss=0.06GB peak=0.06GB t=0.3s values: 2
+level  4 (pivot p_4, m=17, RC): states=570000 edges=8249040 nvalues=1 max=4/1 | next=515565 passes=1 cur_list=0.5MB set=4.0MB rss=0.10GB peak=0.10GB t=4.9s values: 4
+level  5 (pivot p_5, m=16, RC): states=515565 edges=6197040 nvalues=1 max=3/1 | next=1239408 passes=1 cur_list=0.5MB set=8.0MB rss=0.11GB peak=0.11GB t=4.2s values: 3
+level  6 (pivot p_6, m=15, RC): states=1239408 edges=11327040 nvalues=1 max=10/3 | next=1887840 passes=1 cur_list=1.6MB set=16.0MB rss=0.17GB peak=0.17GB t=5.7s values: 10/3
+level  7 (pivot p_7, m=14, RC): states=1887840 edges=10174500 nvalues=2 max=18/5 | next=1780680 passes=1 cur_list=2.9MB set=14.9MB rss=0.19GB peak=0.20GB t=6.6s values: 16/5 18/5
+level  8 (pivot p_8, m=13, RC): states=1780680 edges=4545180 nvalues=5 max=5/1 | next=2340420 passes=1 cur_list=3.1MB set=16.0MB rss=0.20GB peak=0.20GB t=5.5s values: 34/9 4 17/4 9/2 5
+level  9 (pivot p_9, m=12, RC): states=2340420 edges=5998680 nvalues=21 max=84/17 | next=2893320 passes=1 cur_list=4.2MB set=17.4MB rss=0.20GB peak=0.20GB t=6.1s values: 3 10/3 7/2 32/9 11/3 66/17 35/9 4 37/9 21/5 38/9 72/17 13/3 40/9 76/17 9/2 78/17 14/3 80/17 44/9 84/17
+level 10 (pivot p_10, m=11, RC): states=2893320 edges=3727800 nvalues=61 max=25/4 | next=1784784 passes=1 cur_list=5.3MB set=13.7MB rss=0.21GB peak=0.21GB t=6.3s values: 15/4 136/35 4 37/9 25/6 46/11 21/5 80/19 38/9 81/19 77/18 30/7 43/10 82/19 13/3 48/11 83/19 35/8 79/18 22/5 84/19 146/33 40/9 9/2 86/19 50/11 41/9 87/19 23/5 83/18 60/13 37/8 162/35 88/19 14/3 184/39 52/11 43/9 24/5 92/19 180/37 39/8 44/9 104/21 184/37 5 46/9 36/7 26/5 100/19 37/7 16/3 60/11 82/15 104/19 50/9 89/16 52/9 6 85/14 25/4
+level 11 (pivot p_11, m=10, RC): states=1784784 edges=4411800 nvalues=56 max=40/7 | next=2513700 passes=1 cur_list=3.6MB set=16.0MB rss=0.21GB peak=0.21GB t=3.5s values: 16/5 10/3 66/17 35/9 95/24 4 25/6 55/13 30/7 13/3 100/23 380/87 35/8 22/5 40/9 9/2 185/41 330/73 95/21 50/11 360/79 380/83 60/13 190/41 65/14 200/43 14/3 360/77 380/81 420/89 90/19 19/4 100/21 110/23 130/27 180/37 190/39 200/41 44/9 400/81 5 76/15 220/43 26/5 120/23 110/21 100/19 90/17 16/3 220/41 65/12 60/11 11/2 50/9 220/39 40/7
+level 12 (pivot p_12, m=9, RC): states=2513700 edges=6347520 nvalues=12 max=8/1 | next=2091615 passes=1 cur_list=4.7MB set=15.9MB rss=0.21GB peak=0.21GB t=3.8s values: 9/2 60/13 90/19 100/21 180/37 5 100/19 60/11 50/9 6 20/3 8
+level 13 (pivot p_13, m=8, RC): states=2091615 edges=13097460 nvalues=4 max=5/1 | next=7300560 passes=1 cur_list=3.6MB set=60.0MB rss=0.29GB peak=0.29GB t=2.8s values: 5/2 10/3 4 5
+level 14 (pivot p_14, m=7, RC): states=7300560 edges=90673320 nvalues=3 max=25/4 | next=18943380 passes=1 cur_list=10.4MB set=128.0MB rss=0.54GB peak=0.54GB t=9.2s values: 5 50/9 25/4
+level 15 (pivot p_15, m=6, RC): states=18943380 edges=153544320 nvalues=3 max=15/2 | next=18931068 passes=1 cur_list=20.6MB set=128.0MB rss=0.57GB peak=0.57GB t=16.3s values: 5 6 15/2
+convert level 16 (m=5): 18931068 RC states -> 2 canonical classes  t=13.8s rss=0.57GB
+level 16 (pivot p_16, m=5, canon): states=2 edges=8 nvalues=2 max=10/1 | next=1 passes=1 cur_list=0.0MB set=0.0MB rss=0.57GB peak=0.57GB t=13.8s values: 20/3 10
+level 17 (pivot p_17, m=4, canon): states=1 edges=16 nvalues=1 max=5/1 | next=1 passes=1 cur_list=0.0MB set=0.0MB rss=0.57GB peak=0.57GB t=0.0s values: 5
+level 18 (pivot p_18, m=3, canon): states=1 edges=6 nvalues=1 max=10/1 | next=1 passes=1 cur_list=0.0MB set=0.0MB rss=0.57GB peak=0.57GB t=0.0s values: 10
+level 19 (pivot p_19, m=2, canon): states=1 edges=4 nvalues=1 max=10/1 | next=1 passes=1 cur_list=0.0MB set=0.0MB rss=0.57GB peak=0.57GB t=0.0s values: 10
+level 20 (pivot p_20, m=1, canon): states=1 edges=0 nvalues=1 max=20/1 | next=0 passes=1 cur_list=0.0MB set=0.0MB rss=0.57GB peak=0.57GB t=0.0s values: 20
+TOTAL states=43880679 GLOBAL MAX PIVOT = 20/1  time=88.9s peak_rss=0.57GB

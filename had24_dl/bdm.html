@@ -1,0 +1,56 @@
+<html>
+<title>Combinatorial Data</title>
+<body bgcolor="white">
+
+<h1>Hadamard matrices</h1>
+
+<p>A <i>Hadamard matrix</i> of order <i>n</i> is an <i>n</i> x <i>n</i>
+matrix of +1 and -1 whose rows (and therefore columns) are 
+orthogonal.  The famous Hadamard conjecture is that a least
+one Hadamard matrix exists for each order that is a multiple of 4.</p>
+
+<p>In the following files there is one Hadamard matrix per line.
+The line consists of <i>n</i> hexadecimal numbers, one per row
+of the matrix. To obtain the actual rows, write the numbers in 
+binary and change all zeros to -1.</p>
+
+<p>Two Hadamard matrices are <i>equivalent</i> if one can be
+obtained from the other by permuting rows, permuting columns, 
+and negating rows and columns.</p>
+
+<p>The Hadamard matrices of order 32 were determined by Hadi
+Kharaghani and Behruz Tayfeh-Rezaie.</p>
+
+<h2>Equivalence classes of Hadamard matrices</h2>
+<p>
+  <a href="hadamard/had4.txt">order 4</a>&nbsp;(1)<br/>
+  <a href="hadamard/had8.txt">order 8</a>&nbsp;(1)<br/>
+  <a href="hadamard/had12.txt">order 12</a>&nbsp;(1)<br/>
+  <a href="hadamard/had16.txt">order 16</a>&nbsp;(5)<br/>
+  <a href="hadamard/had20.txt">order 20</a>&nbsp;(3)<br/>
+  <a href="hadamard/had24.txt">order 24</a>&nbsp;(60)<br/>
+  <a href="hadamard/had28.txt">order 28</a>&nbsp;(487)<br/>
+  <a href="hadamard/had32.txt.gz">order 32 (gzipped)</a>&nbsp;(13710027)
+</p>
+
+<p>For order 32, we also provide two further files.  The first
+contains representatives of the extended equivalence classes
+when the transpose is regarded as equivalent to the original.
+The second contains representatives of the equivalence classes
+of matrices equivalent to their own transposes.</p>
+
+<p>
+  <a href="hadamard/had32_tr.txt.gz">extended classes (gzipped)</a>&nbsp;(6857010)<br/>
+  <a href="hadamard/had32_eqtr.txt.gz">transpose-equivalent classes (gzipped)</a>&nbsp;(3993)
+</p> 
+
+
+<p>&nbsp;</p>
+<hr>
+
+<p>Page Master: Brendan McKay,
+<a href="mailto:brendan.mckay@anu.edu.au">brendan.mckay@anu.edu.au</a></p>
+<p><a href=".">Up to the combinatorial data page</a></p>
+
+</body>
+</html>

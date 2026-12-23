@@ -1,0 +1,145 @@
+2026-12-17 00:57:17 sweep started
+2026-12-17 00:57:17 start mckay20_01.txt attempt=1 budget=3GB resume=none
+2026-12-17 00:59:02 end   mckay20_01.txt rc=0 TOTAL states=24075411 GLOBAL MAX PIVOT = 20/1  time=104.1s peak_rss=0.51GB
+2026-12-17 00:59:02 start mckay20_02.txt attempt=1 budget=3GB resume=none
+2026-12-17 01:00:54 end   mckay20_02.txt rc=0 TOTAL states=28438039 GLOBAL MAX PIVOT = 20/1  time=111.9s peak_rss=0.57GB
+2026-12-17 01:00:54 start mckay20_03.txt attempt=1 budget=3GB resume=none
+2026-12-17 01:02:35 end   mckay20_03.txt rc=0 TOTAL states=24937302 GLOBAL MAX PIVOT = 20/1  time=101.0s peak_rss=0.48GB
+2026-12-17 01:02:35 start h24_01.txt attempt=1 budget=3GB resume=none
+2026-12-17 02:28:44 end   h24_01.txt rc=0 TOTAL states=1739231324 GLOBAL MAX PIVOT = 24/1  time=5169.0s peak_rss=3.28GB
+2026-12-17 02:28:44 start h24_02.txt attempt=1 budget=3GB resume=none
+2026-12-17 02:58:58 end   h24_02.txt rc=5 
+2026-12-17 02:58:58 start h24_03.txt attempt=1 budget=3GB resume=none
+2026-12-17 03:03:48 note: gecp4 rebuilt (hash-set pivot values, no 2048 cap); sweep restarted
+2026-12-17 03:03:52 sweep started
+2026-12-17 03:03:52 skip  mckay20_01.txt (done)
+2026-12-17 03:03:52 skip  mckay20_02.txt (done)
+2026-12-17 03:03:52 skip  mckay20_03.txt (done)
+2026-12-17 03:03:52 skip  h24_01.txt (done)
+2026-12-17 03:03:52 start h24_02.txt attempt=1 budget=3GB resume=11
+2026-12-17 03:26:13 end   h24_02.txt rc=0 TOTAL states=437256800 GLOBAL MAX PIVOT = 24/1  time=1340.9s peak_rss=2.38GB
+2026-12-17 03:26:13 start h24_03.txt attempt=1 budget=3GB resume=06
+2026-12-17 03:35:50 note: gecp4 rebuilt (faster eval + memoized m<=6 canon; validated identical on n=12,16,20); used from the next class on
+2026-12-17 03:36:06 sweep started
+2026-12-17 03:36:06 skip  mckay20_01.txt (done)
+2026-12-17 03:36:06 skip  mckay20_02.txt (done)
+2026-12-17 03:36:06 skip  mckay20_03.txt (done)
+2026-12-17 03:36:06 skip  h24_01.txt (done)
+2026-12-17 03:36:06 skip  h24_02.txt (done)
+2026-12-17 03:36:06 start h24_03.txt attempt=1 budget=3GB resume=07
+2026-12-17 03:54:46 end   h24_03.txt rc=0 TOTAL states=686897577 GLOBAL MAX PIVOT = 24/1  time=1120.0s peak_rss=2.70GB
+2026-12-17 03:54:46 start h24_04.txt attempt=1 budget=3GB resume=none
+2026-12-17 04:15:21 end   h24_04.txt rc=0 TOTAL states=750425622 GLOBAL MAX PIVOT = 24/1  time=1234.5s peak_rss=2.47GB
+2026-12-17 04:15:21 start h24_05.txt attempt=1 budget=3GB resume=none
+2026-12-17 04:28:09 end   h24_05.txt rc=0 TOTAL states=694083410 GLOBAL MAX PIVOT = 24/1  time=768.2s peak_rss=2.41GB
+2026-12-17 04:28:09 start h24_06.txt attempt=1 budget=3GB resume=none
+2026-12-17 04:40:57 end   h24_06.txt rc=0 TOTAL states=688169137 GLOBAL MAX PIVOT = 24/1  time=767.7s peak_rss=2.36GB
+2026-12-17 04:40:57 start h24_07.txt attempt=1 budget=3GB resume=none
+2026-12-17 04:52:49 end   h24_07.txt rc=0 TOTAL states=639021880 GLOBAL MAX PIVOT = 24/1  time=712.0s peak_rss=2.31GB
+2026-12-17 04:52:49 start h24_08.txt attempt=1 budget=3GB resume=none
+2026-12-17 05:04:41 end   h24_08.txt rc=0 TOTAL states=640851744 GLOBAL MAX PIVOT = 24/1  time=711.9s peak_rss=2.16GB
+2026-12-17 05:04:41 start h24_09.txt attempt=1 budget=3GB resume=none
+2026-12-17 05:22:59 end   h24_09.txt rc=0 TOTAL states=1051531388 GLOBAL MAX PIVOT = 24/1  time=1098.0s peak_rss=2.55GB
+2026-12-17 05:22:59 start h24_10.txt attempt=1 budget=3GB resume=none
+2026-12-17 05:37:14 end   h24_10.txt rc=0 TOTAL states=751851706 GLOBAL MAX PIVOT = 24/1  time=854.4s peak_rss=2.07GB
+2026-12-17 05:37:14 start h24_11.txt attempt=1 budget=3GB resume=none
+2026-12-17 05:51:14 end   h24_11.txt rc=0 TOTAL states=750425622 GLOBAL MAX PIVOT = 24/1  time=840.5s peak_rss=2.31GB
+2026-12-17 05:51:14 start h24_12.txt attempt=1 budget=3GB resume=none
+2026-12-17 06:08:22 end   h24_12.txt rc=0 TOTAL states=967835432 GLOBAL MAX PIVOT = 24/1  time=1027.9s peak_rss=3.36GB
+2026-12-17 06:08:22 start h24_13.txt attempt=1 budget=3GB resume=none
+2026-12-17 06:20:29 end   h24_13.txt rc=0 TOTAL states=638671934 GLOBAL MAX PIVOT = 24/1  time=727.1s peak_rss=2.34GB
+2026-12-17 06:20:29 start h24_14.txt attempt=1 budget=3GB resume=none
+2026-12-17 06:31:33 end   h24_14.txt rc=0 TOTAL states=585479892 GLOBAL MAX PIVOT = 24/1  time=663.5s peak_rss=2.29GB
+2026-12-17 06:31:33 start h24_15.txt attempt=1 budget=3GB resume=none
+2026-12-17 06:43:35 end   h24_15.txt rc=0 TOTAL states=646673346 GLOBAL MAX PIVOT = 24/1  time=722.2s peak_rss=2.47GB
+2026-12-17 06:43:35 start h24_16.txt attempt=1 budget=3GB resume=none
+2026-12-17 06:53:25 end   h24_16.txt rc=0 TOTAL states=519984472 GLOBAL MAX PIVOT = 24/1  time=589.9s peak_rss=2.15GB
+2026-12-17 06:53:25 start h24_17.txt attempt=1 budget=3GB resume=none
+2026-12-17 07:04:14 end   h24_17.txt rc=0 TOTAL states=578744768 GLOBAL MAX PIVOT = 24/1  time=648.8s peak_rss=1.90GB
+2026-12-17 07:04:14 start h24_18.txt attempt=1 budget=3GB resume=none
+2026-12-17 07:15:53 end   h24_18.txt rc=0 TOTAL states=619140152 GLOBAL MAX PIVOT = 24/1  time=699.4s peak_rss=1.98GB
+2026-12-17 07:15:53 start h24_19.txt attempt=1 budget=3GB resume=none
+2026-12-17 07:25:53 end   h24_19.txt rc=0 TOTAL states=542819632 GLOBAL MAX PIVOT = 24/1  time=599.7s peak_rss=2.21GB
+2026-12-17 07:25:53 start h24_20.txt attempt=1 budget=3GB resume=none
+2026-12-17 07:37:46 end   h24_20.txt rc=0 TOTAL states=641547806 GLOBAL MAX PIVOT = 24/1  time=713.1s peak_rss=2.69GB
+2026-12-17 07:37:46 start h24_21.txt attempt=1 budget=3GB resume=none
+2026-12-17 07:48:40 end   h24_21.txt rc=0 TOTAL states=577788547 GLOBAL MAX PIVOT = 24/1  time=653.7s peak_rss=2.34GB
+2026-12-17 07:48:40 start h24_22.txt attempt=1 budget=3GB resume=none
+2026-12-17 07:58:39 end   h24_22.txt rc=0 TOTAL states=520749470 GLOBAL MAX PIVOT = 24/1  time=599.2s peak_rss=2.11GB
+2026-12-17 07:58:39 start h24_23.txt attempt=1 budget=3GB resume=none
+2026-12-17 08:16:57 end   h24_23.txt rc=0 TOTAL states=1051531388 GLOBAL MAX PIVOT = 24/1  time=1098.0s peak_rss=2.92GB
+2026-12-17 08:16:57 start h24_24.txt attempt=1 budget=3GB resume=none
+2026-12-17 08:27:55 end   h24_24.txt rc=0 TOTAL states=579962784 GLOBAL MAX PIVOT = 24/1  time=657.8s peak_rss=2.10GB
+2026-12-17 08:27:55 start h24_25.txt attempt=1 budget=3GB resume=none
+2026-12-17 08:38:02 end   h24_25.txt rc=0 TOTAL states=523277834 GLOBAL MAX PIVOT = 24/1  time=607.1s peak_rss=1.86GB
+2026-12-17 08:38:02 start h24_26.txt attempt=1 budget=3GB resume=none
+2026-12-17 08:49:10 end   h24_26.txt rc=0 TOTAL states=579521340 GLOBAL MAX PIVOT = 24/1  time=667.2s peak_rss=1.88GB
+2026-12-17 08:49:10 start h24_27.txt attempt=1 budget=3GB resume=none
+2026-12-17 09:01:30 end   h24_27.txt rc=0 TOTAL states=645194022 GLOBAL MAX PIVOT = 24/1  time=740.7s peak_rss=2.29GB
+2026-12-17 09:01:30 start h24_28.txt attempt=1 budget=3GB resume=none
+2026-12-17 09:18:30 end   h24_28.txt rc=0 TOTAL states=967835432 GLOBAL MAX PIVOT = 24/1  time=1019.4s peak_rss=2.62GB
+2026-12-17 09:18:30 start h24_29.txt attempt=1 budget=3GB resume=none
+2026-12-17 09:36:22 end   h24_29.txt rc=0 TOTAL states=976850546 GLOBAL MAX PIVOT = 24/1  time=1072.0s peak_rss=2.33GB
+2026-12-17 09:36:22 start h24_30.txt attempt=1 budget=3GB resume=none
+2026-12-17 09:50:22 end   h24_30.txt rc=0 TOTAL states=694083410 GLOBAL MAX PIVOT = 24/1  time=840.5s peak_rss=2.36GB
+2026-12-17 09:50:23 start h24_31.txt attempt=1 budget=3GB resume=none
+2026-12-17 10:05:08 end   h24_31.txt rc=0 TOTAL states=688169137 GLOBAL MAX PIVOT = 24/1  time=885.8s peak_rss=2.45GB
+2026-12-17 10:05:08 start h24_32.txt attempt=1 budget=3GB resume=none
+2026-12-17 10:21:06 end   h24_32.txt rc=0 TOTAL states=585479892 GLOBAL MAX PIVOT = 24/1  time=957.2s peak_rss=2.04GB
+2026-12-17 10:21:06 start h24_33.txt attempt=1 budget=3GB resume=none
+2026-12-17 10:38:01 end   h24_33.txt rc=0 TOTAL states=578744768 GLOBAL MAX PIVOT = 24/1  time=1015.6s peak_rss=2.17GB
+2026-12-17 10:38:01 start h24_34.txt attempt=1 budget=3GB resume=none
+2026-12-17 11:04:02 end   h24_34.txt rc=0 TOTAL states=906521180 GLOBAL MAX PIVOT = 24/1  time=1560.5s peak_rss=2.78GB
+2026-12-17 11:04:02 start h24_35.txt attempt=1 budget=3GB resume=none
+2026-12-17 11:16:01 end   h24_35.txt rc=0 TOTAL states=577788547 GLOBAL MAX PIVOT = 24/1  time=719.0s peak_rss=2.49GB
+2026-12-17 11:16:01 start h24_36.txt attempt=1 budget=3GB resume=none
+2026-12-17 11:26:42 end   h24_36.txt rc=0 TOTAL states=579962784 GLOBAL MAX PIVOT = 24/1  time=641.5s peak_rss=2.26GB
+2026-12-17 11:26:43 start h24_37.txt attempt=1 budget=3GB resume=none
+2026-12-17 11:37:15 end   h24_37.txt rc=0 TOTAL states=579521340 GLOBAL MAX PIVOT = 24/1  time=632.4s peak_rss=2.32GB
+2026-12-17 11:37:15 start h24_38.txt attempt=1 budget=3GB resume=none
+2026-12-17 11:46:46 end   h24_38.txt rc=0 TOTAL states=518881048 GLOBAL MAX PIVOT = 24/1  time=570.9s peak_rss=2.26GB
+2026-12-17 11:46:46 start h24_39.txt attempt=1 budget=3GB resume=none
+2026-12-17 11:56:34 end   h24_39.txt rc=0 TOTAL states=518881048 GLOBAL MAX PIVOT = 24/1  time=588.3s peak_rss=2.42GB
+2026-12-17 11:56:34 start h24_40.txt attempt=1 budget=3GB resume=none
+2026-12-17 12:06:00 end   h24_40.txt rc=0 TOTAL states=515086028 GLOBAL MAX PIVOT = 24/1  time=566.1s peak_rss=2.35GB
+2026-12-17 12:06:00 start h24_41.txt attempt=1 budget=3GB resume=none
+2026-12-17 12:15:26 end   h24_41.txt rc=0 TOTAL states=517484473 GLOBAL MAX PIVOT = 24/1  time=565.3s peak_rss=2.14GB
+2026-12-17 12:15:26 start h24_42.txt attempt=1 budget=3GB resume=none
+2026-12-17 12:24:01 end   h24_42.txt rc=0 TOTAL states=457276140 GLOBAL MAX PIVOT = 24/1  time=515.0s peak_rss=1.92GB
+2026-12-17 12:24:01 start h24_43.txt attempt=1 budget=3GB resume=none
+2026-12-17 12:34:40 end   h24_43.txt rc=0 TOTAL states=517667465 GLOBAL MAX PIVOT = 24/1  time=639.6s peak_rss=2.00GB
+2026-12-17 12:34:40 start h24_44.txt attempt=1 budget=3GB resume=none
+2026-12-17 12:55:04 end   h24_44.txt rc=0 TOTAL states=906521180 GLOBAL MAX PIVOT = 24/1  time=1223.6s peak_rss=2.39GB
+2026-12-17 12:55:04 start h24_45.txt attempt=1 budget=3GB resume=none
+2026-12-17 13:23:21 end   h24_45.txt rc=0 TOTAL states=1192396616 GLOBAL MAX PIVOT = 24/1  time=1696.8s peak_rss=3.26GB
+2026-12-17 13:23:21 start h24_46.txt attempt=1 budget=3GB resume=none
+2026-12-17 13:47:53 end   h24_46.txt rc=0 TOTAL states=905500872 GLOBAL MAX PIVOT = 24/1  time=1471.6s peak_rss=2.40GB
+2026-12-17 13:47:53 start h24_47.txt attempt=1 budget=3GB resume=none
+2026-12-17 14:03:33 end   h24_47.txt rc=0 TOTAL states=639021880 GLOBAL MAX PIVOT = 24/1  time=940.1s peak_rss=2.18GB
+2026-12-17 14:03:33 start h24_48.txt attempt=1 budget=3GB resume=none
+2026-12-17 14:16:23 end   h24_48.txt rc=0 TOTAL states=640851744 GLOBAL MAX PIVOT = 24/1  time=769.6s peak_rss=2.04GB
+2026-12-17 14:16:23 start h24_49.txt attempt=1 budget=3GB resume=none
+2026-12-17 14:27:01 end   h24_49.txt rc=0 TOTAL states=519984472 GLOBAL MAX PIVOT = 24/1  time=638.7s peak_rss=2.34GB
+2026-12-17 14:27:01 start h24_50.txt attempt=1 budget=3GB resume=none
+2026-12-17 14:37:18 end   h24_50.txt rc=0 TOTAL states=542819632 GLOBAL MAX PIVOT = 24/1  time=616.2s peak_rss=2.30GB
+2026-12-17 14:37:18 start h24_51.txt attempt=1 budget=3GB resume=none
+2026-12-17 14:47:38 end   h24_51.txt rc=0 TOTAL states=520749470 GLOBAL MAX PIVOT = 24/1  time=620.4s peak_rss=2.35GB
+2026-12-17 14:47:38 start h24_52.txt attempt=1 budget=3GB resume=none
+2026-12-17 14:57:57 end   h24_52.txt rc=0 TOTAL states=523277834 GLOBAL MAX PIVOT = 24/1  time=618.9s peak_rss=1.98GB
+2026-12-17 14:57:57 start h24_53.txt attempt=1 budget=3GB resume=none
+2026-12-17 15:06:49 end   h24_53.txt rc=0 TOTAL states=457276140 GLOBAL MAX PIVOT = 24/1  time=531.4s peak_rss=1.97GB
+2026-12-17 15:06:49 start h24_54.txt attempt=1 budget=3GB resume=none
+2026-12-17 15:22:37 end   h24_54.txt rc=0 TOTAL states=840106306 GLOBAL MAX PIVOT = 24/1  time=947.7s peak_rss=2.67GB
+2026-12-17 15:22:37 start h24_55.txt attempt=1 budget=3GB resume=none
+2026-12-17 15:31:03 end   h24_55.txt rc=0 TOTAL states=404003560 GLOBAL MAX PIVOT = 24/1  time=506.2s peak_rss=2.16GB
+2026-12-17 15:31:03 start h24_56.txt attempt=1 budget=3GB resume=none
+2026-12-17 15:48:32 end   h24_56.txt rc=0 TOTAL states=905500872 GLOBAL MAX PIVOT = 24/1  time=1048.7s peak_rss=2.89GB
+2026-12-17 15:48:32 start h24_57.txt attempt=1 budget=3GB resume=none
+2026-12-17 15:54:54 end   h24_57.txt rc=0 TOTAL states=294704117 GLOBAL MAX PIVOT = 24/1  time=382.2s peak_rss=2.12GB
+2026-12-17 15:54:54 start h24_58.txt attempt=1 budget=3GB resume=none
+2026-12-17 16:12:55 end   h24_58.txt rc=0 TOTAL states=976850546 GLOBAL MAX PIVOT = 24/1  time=1081.1s peak_rss=3.39GB
+2026-12-17 16:12:55 start h24_59.txt attempt=1 budget=3GB resume=none
+2026-12-17 16:28:21 end   h24_59.txt rc=0 TOTAL states=840106306 GLOBAL MAX PIVOT = 24/1  time=926.1s peak_rss=2.88GB
+2026-12-17 16:28:21 start h24_60.txt attempt=1 budget=3GB resume=none
+2026-12-17 16:49:52 end   h24_60.txt rc=0 TOTAL states=1192396616 GLOBAL MAX PIVOT = 24/1  time=1290.8s peak_rss=2.41GB
+2026-12-17 16:49:52 sweep finished

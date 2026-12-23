@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+# compiled programs and sweep checkpoints
+/had20/gecp4
+/equiv
+/andia_check/check4096
+/andia_check/hadamard_cp/
+/had24/spill_*
