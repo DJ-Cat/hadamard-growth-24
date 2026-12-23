@@ -21,13 +21,3 @@ Run the sweep (resumable; checkpoints go to `had24/spill_*`, a few hundred MB pe
 
     caffeinate -i had24/sweep.sh
     python3 had24/summarize.py
-
-Status 2026-12-17: DONE.
-- Order 20: all 3 classes verified against Zenodo 10.5281/zenodo.20959387 (max pivot 20).
-- Order 24: all 60 classes (McKay's representatives) searched exhaustively, about 5.4e10 states in total. Every class
-  has maximum pivot exactly 24, and every pivot before the last is at most 12 = n/2. Per-class numbers are in
-  `had24/final_summary.txt`.
-- The 60 classes give 36 distinct GECP fingerprints: 24 pairs {H, H^T} (the transpose has the same pivot sets and
-  state counts) plus 12 classes equivalent to their own transpose. Checked exactly with `had24/equiv.c`; results in
-  `had24/transpose_check.txt`. McKay class 57 is the Paley (q = 23) class.
-- The 60 order-24 representatives are pairwise inequivalent (all 1770 pairs, `had24/pairwise_check.txt`).
